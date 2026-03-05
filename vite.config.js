@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => {
   const isProd = mode === 'production'
 
   return {
-    base: isProd ? '/todo-react/' : '/',
+    base: isProd ? '/TodoList-React/' : '/',
     plugins: [react()],
     resolve: {
       alias: {
